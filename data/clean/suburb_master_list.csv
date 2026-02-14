@@ -1,0 +1,415 @@
+Suburb,In_Property_Data,In_Crime_Data,In_Census_Data
+ADELAIDE,True,True,True
+NORTH ADELAIDE,True,True,True
+ALDGATE,True,True,True
+BELAIR,True,True,True
+BRIDGEWATER,True,True,True
+CAREY GULLY,True,True,True
+CRAFERS,True,True,True
+CRAFERS WEST,True,True,True
+GREENHILL,True,True,True
+HEATHFIELD,True,True,True
+MARBLE HILL,True,True,True
+MOUNT GEORGE,True,True,True
+MYLOR,True,True,True
+NORTON SUMMIT,True,True,True
+PICCADILLY,True,True,True
+ROSTREVOR,True,True,True
+STIRLING,True,True,True
+STONYFELL,True,True,True
+SUMMERTOWN,True,True,True
+TERINGIE,True,True,True
+UPPER STURT,True,True,True
+URAIDLA,True,True,True
+WOODFORDE,True,True,True
+AULDANA,True,True,True
+BEAUMONT,True,True,True
+BEULAH PARK,True,True,True
+BURNSIDE,True,True,True
+DULWICH,True,True,True
+ERINDALE,True,True,True
+FREWVILLE,True,True,True
+GLEN OSMOND,True,True,True
+GLENSIDE,True,True,True
+GLENUNGA,True,True,True
+HAZELWOOD PARK,True,True,True
+KENSINGTON GARDENS,True,True,True
+KENSINGTON PARK,True,True,True
+LEABROOK,True,True,True
+LINDEN PARK,True,True,True
+MAGILL,True,True,True
+MOUNT OSMOND,True,True,True
+ROSSLYN PARK,True,True,True
+ST GEORGES,True,True,True
+TOORAK GARDENS,True,True,True
+TUSMORE,True,True,True
+WATTLE PARK,True,True,True
+ATHELSTONE,True,True,True
+CAMPBELLTOWN,True,True,True
+HECTORVILLE,True,True,True
+NEWTON,True,True,True
+PARADISE,True,True,True
+TRANMERE,True,True,True
+ALBERT PARK,True,True,True
+ALLENBY GARDENS,True,True,True
+ATHOL PARK,True,True,True
+BEVERLEY,True,True,True
+BROMPTON,True,True,True
+CHELTENHAM,True,True,True
+CROYDON,True,True,True
+DEVON PARK,True,True,True
+FINDON,True,True,True
+FLINDERS PARK,True,True,True
+FULHAM GARDENS,True,True,True
+GRANGE,True,True,True
+HENDON,True,True,True
+HENLEY BEACH,True,True,True
+HENLEY BEACH SOUTH,True,True,True
+KIDMAN PARK,True,True,True
+KILKENNY,True,True,True
+OVINGHAM,True,True,True
+PENNINGTON,True,True,True
+RENOWN PARK,True,True,True
+RIDLEYTON,True,True,True
+ROSEWATER,True,True,True
+ROYAL PARK,True,True,True
+SEATON,True,True,True
+SEMAPHORE PARK,True,True,True
+ST CLAIR,True,True,True
+TENNYSON,True,True,True
+WEST BEACH,True,True,True
+WEST CROYDON,True,True,True
+WEST LAKES,True,True,True
+WEST LAKES SHORE,True,True,True
+WOODVILLE,True,True,True
+WOODVILLE NORTH,True,True,True
+WOODVILLE PARK,True,True,True
+WOODVILLE SOUTH,True,True,True
+WOODVILLE WEST,True,True,True
+EVANSTON,True,True,True
+EVANSTON GARDENS,True,True,True
+EVANSTON PARK,True,True,True
+EVANSTON SOUTH,True,True,True
+GAWLER,True,True,True
+GAWLER EAST,True,True,True
+GAWLER SOUTH,True,True,True
+GAWLER WEST,True,True,True
+WILLASTON,True,True,True
+BRIGHTON,True,True,True
+GLENELG,True,True,True
+GLENELG EAST,True,True,True
+GLENELG NORTH,True,True,True
+HOVE,True,True,True
+KINGSTON PARK,True,True,True
+NORTH BRIGHTON,True,True,True
+SEACLIFF,True,True,True
+SEACLIFF PARK,True,True,True
+SOMERTON PARK,True,True,True
+SOUTH BRIGHTON,True,True,True
+ASCOT PARK,True,True,True
+BEDFORD PARK,True,True,True
+CLOVELLY PARK,True,True,True
+DARLINGTON,True,True,True
+DOVER GARDENS,True,True,True
+EDWARDSTOWN,True,True,True
+GLANDORE,True,True,True
+GLENGOWRIE,True,True,True
+HALLETT COVE,True,True,True
+MARINO,True,True,True
+MARION,True,True,True
+MITCHELL PARK,True,True,True
+MORPHETTVILLE,True,True,True
+OAKLANDS PARK,True,True,True
+O'HALLORAN HILL,True,True,True
+PARK HOLME,True,True,True
+PLYMPTON PARK,True,True,True
+SEACOMBE GARDENS,True,True,True
+SEACOMBE HEIGHTS,True,True,True
+SEAVIEW DOWNS,True,True,True
+SHEIDOW PARK,True,True,True
+SOUTH PLYMPTON,True,True,True
+STURT,True,True,True
+TROTT PARK,True,True,True
+WARRADALE,True,True,True
+BELLEVUE HEIGHTS,True,True,True
+BLACKWOOD,True,True,True
+CLAPHAM,True,True,True
+CLARENCE GARDENS,True,True,True
+COLONEL LIGHT GARDENS,True,True,True
+COROMANDEL VALLEY,True,True,True
+CRAIGBURN FARM,True,True,True
+CUMBERLAND PARK,True,True,True
+DAW PARK,True,True,True
+EDEN HILLS,True,True,True
+GLENALTA,True,True,True
+HAWTHORN,True,True,True
+HAWTHORNDENE,True,True,True
+KINGSWOOD,True,True,True
+LOWER MITCHAM,True,True,True
+MELROSE PARK,True,True,True
+MITCHAM,True,True,True
+NETHERBY,True,True,True
+PANORAMA,True,True,True
+PASADENA,True,True,True
+SPRINGFIELD,True,True,True
+ST MARYS,True,True,True
+TORRENS PARK,True,True,True
+URRBRAE,True,True,True
+WESTBOURNE PARK,True,True,True
+COLLEGE PARK,True,True,True
+EVANDALE,True,True,True
+FELIXSTOW,True,True,True
+GLYNDE,True,True,True
+HEATHPOOL,True,True,True
+JOSLIN,True,True,True
+KENSINGTON,True,True,True
+MARDEN,True,True,True
+MAYLANDS,True,True,True
+NORWOOD,True,True,True
+PAYNEHAM,True,True,True
+PAYNEHAM SOUTH,True,True,True
+ROYSTON PARK,True,True,True
+ST MORRIS,True,True,True
+ST PETERS,True,True,True
+STEPNEY,True,True,True
+TRINITY GARDENS,True,True,True
+ABERFOYLE PARK,True,True,True
+ALDINGA,True,True,True
+ALDINGA BEACH,True,True,True
+CHANDLERS HILL,True,True,True
+CHRISTIE DOWNS,True,True,True
+CHRISTIES BEACH,True,True,True
+CLARENDON,True,True,True
+FLAGSTAFF HILL,True,True,True
+HACKHAM,True,True,True
+HACKHAM WEST,True,True,True
+HAPPY VALLEY,True,True,True
+HUNTFIELD HEIGHTS,True,True,True
+KANGARILLA,True,True,True
+MASLIN BEACH,True,True,True
+MCLAREN FLAT,True,True,True
+MCLAREN VALE,True,True,True
+MOANA,True,True,True
+MORPHETT VALE,True,True,True
+NOARLUNGA DOWNS,True,True,True
+OLD NOARLUNGA,True,True,True
+OLD REYNELLA,True,True,True
+ONKAPARINGA HILLS,True,True,True
+O'SULLIVAN BEACH,True,True,True
+PORT NOARLUNGA,True,True,True
+PORT NOARLUNGA SOUTH,True,True,True
+PORT WILLUNGA,True,True,True
+REYNELLA,True,True,True
+REYNELLA EAST,True,True,True
+SEAFORD,True,True,True
+SEAFORD HEIGHTS,True,True,True
+SEAFORD MEADOWS,True,True,True
+SEAFORD RISE,True,True,True
+SELLICKS BEACH,True,True,True
+VALE PARK,True,True,True
+WILLUNGA,True,True,True
+WOODCROFT,True,True,True
+ANDREWS FARM,True,True,True
+ANGLE VALE,True,True,True
+BLAKEVIEW,True,True,True
+CRAIGMORE,True,True,True
+DAVOREN PARK,True,True,True
+ELIZABETH,True,True,True
+ELIZABETH DOWNS,True,True,True
+ELIZABETH EAST,True,True,True
+ELIZABETH GROVE,True,True,True
+ELIZABETH NORTH,True,True,True
+ELIZABETH PARK,True,True,True
+ELIZABETH SOUTH,True,True,True
+ELIZABETH VALE,True,True,True
+EYRE,True,True,True
+HILLBANK,True,True,True
+MUNNO PARA,True,True,True
+MUNNO PARA WEST,True,True,True
+ONE TREE HILL,True,True,True
+SMITHFIELD,True,True,True
+SMITHFIELD PLAINS,True,True,True
+VIRGINIA,True,True,True
+ALBERTON,True,True,True
+ANGLE PARK,True,True,True
+BIRKENHEAD,True,True,True
+BLAIR ATHOL,True,True,True
+BROADVIEW,True,True,True
+CLEARVIEW,True,True,True
+CROYDON PARK,True,True,True
+DERNANCOURT,True,True,True
+DRY CREEK,True,True,True
+ENFIELD,True,True,True
+ETHELTON,True,True,True
+EXETER,True,True,True
+FERRYDEN PARK,True,True,True
+GEPPS CROSS,True,True,True
+GILLES PLAINS,True,True,True
+GILLMAN,True,True,True
+GREENACRES,True,True,True
+HAMPSTEAD GARDENS,True,True,True
+HILLCREST,True,True,True
+HOLDEN HILL,True,True,True
+KILBURN,True,True,True
+KLEMZIG,True,True,True
+LARGS BAY,True,True,True
+LARGS NORTH,True,True,True
+LIGHTSVIEW,True,True,True
+MANNINGHAM,True,True,True
+MANSFIELD PARK,True,True,True
+NORTH HAVEN,True,True,True
+NORTHFIELD,True,True,True
+NORTHGATE,True,True,True
+OAKDEN,True,True,True
+OSBORNE,True,True,True
+OTTOWAY,True,True,True
+PETERHEAD,True,True,True
+PORT ADELAIDE,True,True,True
+PROSPECT,True,True,True
+QUEENSTOWN,True,True,True
+SEFTON PARK,True,True,True
+SEMAPHORE,True,True,True
+SEMAPHORE SOUTH,True,True,True
+TAPEROO,True,True,True
+VALLEY VIEW,True,True,True
+WALKLEY HEIGHTS,True,True,True
+WINDSOR GARDENS,True,True,True
+WINGFIELD,True,True,True
+WOODVILLE GARDENS,True,True,True
+COLLINSWOOD,True,True,True
+FITZROY,True,True,True
+MEDINDIE GARDENS,True,True,True
+NAILSWORTH,True,True,True
+BRAHMA LODGE,True,True,True
+BURTON,True,True,True
+DIREK,True,True,True
+GULFVIEW HEIGHTS,True,True,True
+INGLE FARM,True,True,True
+MAWSON LAKES,True,True,True
+MODBURY HEIGHTS,True,True,True
+PARA HILLS,True,True,True
+PARA HILLS WEST,True,True,True
+PARA VISTA,True,True,True
+PARAFIELD GARDENS,True,True,True
+PARALOWIE,True,True,True
+POORAKA,True,True,True
+SALISBURY,True,True,True
+SALISBURY DOWNS,True,True,True
+SALISBURY EAST,True,True,True
+SALISBURY HEIGHTS,True,True,True
+SALISBURY NORTH,True,True,True
+SALISBURY PARK,True,True,True
+SALISBURY PLAIN,True,True,True
+BANKSIA PARK,True,True,True
+FAIRVIEW PARK,True,True,True
+GOLDEN GROVE,True,True,True
+GREENWITH,True,True,True
+HIGHBURY,True,True,True
+HOPE VALLEY,True,True,True
+MODBURY,True,True,True
+MODBURY NORTH,True,True,True
+REDWOOD PARK,True,True,True
+RIDGEHAVEN,True,True,True
+ST AGNES,True,True,True
+SURREY DOWNS,True,True,True
+TEA TREE GULLY,True,True,True
+VISTA,True,True,True
+WYNN VALE,True,True,True
+BLACK FOREST,True,True,True
+CLARENCE PARK,True,True,True
+EVERARD PARK,True,True,True
+FORESTVILLE,True,True,True
+FULLARTON,True,True,True
+GOODWOOD,True,True,True
+HIGHGATE,True,True,True
+HYDE PARK,True,True,True
+KESWICK,True,True,True
+KINGS PARK,True,True,True
+MALVERN,True,True,True
+MILLSWOOD,True,True,True
+MYRTLE BANK,True,True,True
+PARKSIDE,True,True,True
+UNLEY,True,True,True
+UNLEY PARK,True,True,True
+WAYVILLE,True,True,True
+GILBERTON,True,True,True
+MEDINDIE,True,True,True
+WALKERVILLE,True,True,True
+ASHFORD,True,True,True
+BROOKLYN PARK,True,True,True
+CAMDEN PARK,True,True,True
+COWANDILLA,True,True,True
+FULHAM,True,True,True
+HILTON,True,True,True
+KURRALTA PARK,True,True,True
+LOCKLEYS,True,True,True
+MARLESTON,True,True,True
+MILE END,True,True,True
+NETLEY,True,True,True
+NORTH PLYMPTON,True,True,True
+NOVAR GARDENS,True,True,True
+PLYMPTON,True,True,True
+RICHMOND,True,True,True
+TORRENSVILLE,True,True,True
+UNDERDALE,True,True,True
+WEST RICHMOND,True,True,True
+WATERFALL GULLY,True,True,True
+EASTWOOD,True,True,True
+ROSE PARK,True,True,True
+BOWDEN,True,True,True
+WELLAND,True,True,True
+WEST HINDMARSH,True,True,True
+REID,True,True,True
+GLENELG SOUTH,True,True,True
+TONSLEY,True,True,True
+LYNTON,True,True,True
+FIRLE,True,True,True
+MARRYATVILLE,True,True,True
+DUDLEY PARK,True,True,True
+GLANVILLE,True,True,True
+THORNGATE,True,True,True
+THEBARTON,True,True,True
+SKYE,True,True,True
+HACKNEY,True,True,True
+ST KILDA,True,True,True
+BASKET RANGE,True,True,True
+CHERRYVILLE,True,True,True
+LONGWOOD,True,True,True
+LEAWOOD GARDENS,True,True,True
+KENT TOWN,True,True,True
+YATALA VALE,True,True,True
+SCOTT CREEK,True,True,True
+GREEN FIELDS,True,True,True
+BRADBURY,True,True,True
+IRONBANK,True,True,True
+HILLIER,True,True,True
+WILLUNGA SOUTH,True,True,True
+ASHTON,True,True,True
+HINDMARSH,True,True,True
+NEW PORT,True,True,True
+BALHANNAH,True,True,True
+BIRDWOOD,True,True,True
+FOREST RANGE,True,True,True
+GUMERACHA,True,True,True
+HAHNDORF,True,True,True
+INGLEWOOD,True,True,True
+KERSBROOK,True,True,True
+LENSWOOD,True,True,True
+LITTLEHAMPTON,True,True,True
+LOBETHAL,True,True,True
+MOUNT TORRENS,True,True,True
+WOODSIDE,True,True,True
+CALLINGTON,True,True,True
+ECHUNGA,True,True,True
+KANMANTOO,True,True,True
+MACCLESFIELD,True,True,True
+MEADOWS,True,True,True
+MOUNT BARKER,True,True,True
+NAIRNE,True,True,True
+RIVERLEA PARK,True,True,False
+CHARLESTON,True,True,True
+OAKBANK,True,True,True
+ONKAPARINGA HEIGHTS,True,True,False
+REGENCY PARK,True,True,True
+MONTACUTE,True,True,True
+MUNNO PARA DOWNS,True,True,True

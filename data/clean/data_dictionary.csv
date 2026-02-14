@@ -1,0 +1,35 @@
+Column,Category,Description
+Suburb,Property,Property price metric: Suburb
+Current_Price_2025,Property,Property price metric: Current_Price_2025
+First_Price_2019,Property,Property price metric: First_Price_2019
+Price_Growth_Percent,Property,Property price metric: Price_Growth_Percent
+Price_Growth_Amount,Property,Property price metric: Price_Growth_Amount
+Avg_Price_All_Time,Property,Property price metric: Avg_Price_All_Time
+Median_Price_All_Time,Property,Property price metric: Median_Price_All_Time
+Min_Price_Ever,Property,Property price metric: Min_Price_Ever
+Max_Price_Ever,Property,Property price metric: Max_Price_Ever
+Price_Volatility,Property,Property price metric: Price_Volatility
+Quarter_Count,Property,Property price metric: Quarter_Count
+Total_Crime_Count,Crime,Crime statistic: Total_Crime_Count
+Property_Crime_Count,Crime,Crime statistic: Property_Crime_Count
+Person_Crime_Count,Crime,Crime statistic: Person_Crime_Count
+G01_Population_Total,Census,Census 2021 data: G01_Population_Total
+G01_Population_Male,Census,Census 2021 data: G01_Population_Male
+G01_Population_Female,Census,Census 2021 data: G01_Population_Female
+G02_Median_age_persons,Census,Census 2021 data: G02_Median_age_persons
+G02_Median_mortgage_repay_monthly,Census,Census 2021 data: G02_Median_mortgage_repay_monthly
+G02_Median_tot_prsnl_inc_weekly,Census,Census 2021 data: G02_Median_tot_prsnl_inc_weekly
+G02_Median_rent_weekly,Census,Census 2021 data: G02_Median_rent_weekly
+G02_Median_tot_fam_inc_weekly,Census,Census 2021 data: G02_Median_tot_fam_inc_weekly
+G02_Average_num_psns_per_bedroom,Census,Census 2021 data: G02_Average_num_psns_per_bedroom
+G02_Median_tot_hhd_inc_weekly,Census,Census 2021 data: G02_Median_tot_hhd_inc_weekly
+G02_Average_household_size,Census,Census 2021 data: G02_Average_household_size
+G17A_M_Neg_Nil_income_15_19_yrs,Census,Census 2021 data: G17A_M_Neg_Nil_income_15_19_yrs
+G17A_M_Neg_Nil_income_20_24_yrs,Census,Census 2021 data: G17A_M_Neg_Nil_income_20_24_yrs
+G17A_M_Neg_Nil_income_25_34_yrs,Census,Census 2021 data: G17A_M_Neg_Nil_income_25_34_yrs
+G17A_M_Neg_Nil_income_35_44_yrs,Census,Census 2021 data: G17A_M_Neg_Nil_income_35_44_yrs
+G17A_M_Neg_Nil_income_45_54_yrs,Census,Census 2021 data: G17A_M_Neg_Nil_income_45_54_yrs
+G17A_M_Neg_Nil_income_55_64_yrs,Census,Census 2021 data: G17A_M_Neg_Nil_income_55_64_yrs
+G17A_M_Neg_Nil_income_65_74_yrs,Census,Census 2021 data: G17A_M_Neg_Nil_income_65_74_yrs
+G17A_M_Neg_Nil_income_75_84_yrs,Census,Census 2021 data: G17A_M_Neg_Nil_income_75_84_yrs
+G17A_M_Negtve_Nil_incme_85_yrs_ovr,Census,Census 2021 data: G17A_M_Negtve_Nil_incme_85_yrs_ovr
