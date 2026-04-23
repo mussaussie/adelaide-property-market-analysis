@@ -1,14 +1,16 @@
 Metric,Value
-Total Suburbs,361.0
-Census 2021 Avg Rent,334.91
-Fair Rent 2025 (House),500.7
-Actual Rent 2025 (House),600.84
-Landlord Premium Weekly,87.08
-Landlord Premium Annual,4528.04
+Total Suburbs,414.0
+Census 2021 Avg Rent,333.45
+Fair Rent 2025 (House),498.51
+Actual Rent 2025 (House),665.88
+Market Premium Weekly,170.11
+Market Premium Annual,8845.66
 Fair Yield 2025,2.26
-Actual Yield 2025,2.71
-Avg Affordability Ratio,37.17
-Suburbs in Crisis (>40%),114.0
-Investment Opportunities,159.0
-Fair Rent 2026 (House),525.73
-Actual Rent 2026 (House),630.88
+Actual Yield 2025,2.98
+Avg Affordability Ratio,43.14
+Suburbs in Crisis (>40%),254.0
+Investment Opportunities,167.0
+Fair Rent 2026 (House),523.43
+Actual Rent 2026 (House),699.17
+Actual Rent Source Coverage,414.0
+High Confidence Bond Rent Count,182.0

@@ -1,0 +1,38 @@
+{
+  "source_folder": "C:\\Users\\mussa\\OneDrive\\Desktop\\Projects\\sa_property_ML\\data\\privare_rental",
+  "source_file_count": 16,
+  "periods": [
+    "2022-03",
+    "2022-06",
+    "2022-09",
+    "2022-12",
+    "2023-03",
+    "2023-06",
+    "2023-09",
+    "2023-12",
+    "2024-03",
+    "2024-06",
+    "2024-09",
+    "2024-12",
+    "2025-03",
+    "2025-06",
+    "2025-09",
+    "2025-12"
+  ],
+  "timeseries_rows": 10174,
+  "unique_source_suburbs": 1078,
+  "master_suburb_rows": 414,
+  "master_suburbs_with_latest_total_rent": 414,
+  "master_suburbs_with_latest_house_rent": 414,
+  "master_suburbs_with_latest_unit_rent": 380,
+  "training_rows": 5745,
+  "prediction_input_rows": 414,
+  "fair_baseline_method": "2021 Census rent + 30% inflation",
+  "actual_rent_source": "SA private rental bond report",
+  "outputs": {
+    "timeseries": "C:\\Users\\mussa\\OneDrive\\Desktop\\Projects\\sa_property_ML\\data\\rental\\private_rental_bond_timeseries_2022_2025.csv",
+    "latest_by_suburb": "C:\\Users\\mussa\\OneDrive\\Desktop\\Projects\\sa_property_ML\\data\\rental\\private_rental_bond_latest_by_suburb.csv",
+    "training": "C:\\Users\\mussa\\OneDrive\\Desktop\\Projects\\sa_property_ML\\data\\rental\\private_rental_bond_training_next_quarter.csv",
+    "prediction_input": "C:\\Users\\mussa\\OneDrive\\Desktop\\Projects\\sa_property_ML\\data\\rental\\private_rental_bond_prediction_input_Q1_2026.csv"
+  }
+}

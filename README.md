@@ -16,7 +16,7 @@
 
 ## Key Statistics at a Glance
 
-> **Latest refresh:** Outputs were regenerated on **23 April 2026** after adding `lsg_stats_2026_q1.xlsx` and `data_sa_crime_q2_2025-26.csv`. Some output filenames still contain `2019_2025`, `Q4_2025`, or `2025_2026` for downstream compatibility, but the contents now include the latest property quarter and crime data listed below.
+> **Latest refresh:** Outputs were regenerated on **24 April 2026** after adding `lsg_stats_2026_q1.xlsx`, `data_sa_crime_q2_2025-26.csv`, and **16 quarterly private rental bond reports (2022 Q1 to 2025 Q4)**. Some output filenames still contain `2019_2025`, `Q4_2025`, or `2025_2026` for downstream compatibility, but the contents now include the latest property quarter, crime data, and rental analysis listed below.
 
 ### Market Overview (Latest Quarter: Q1 2026)
 
@@ -40,12 +40,15 @@ The latest refresh now extracts quarterly sales volume from the property price s
 
 | Metric | Value |
 |--------|-------|
-| Suburbs with Rental Data | 361 |
-| Median Fair Rental Yield (House) | 2.29% |
-| Mean Fair Rental Yield (House) | 2.26% |
-| Affordable Suburbs (< 30% income) | 26 (7.2%) |
-| Stressed Suburbs (30–40% income) | 221 (61.2%) |
-| Severe Crisis Suburbs (> 40% income) | 114 (31.6%) |
+| Suburbs with Actual Rental Bond Rent | 414 |
+| Median Actual Market Rent | $600/week |
+| Median Market Rent Premium vs Fair Baseline | 40.5% |
+| High-Confidence Bond Rent Suburbs | 182 |
+| Medium-Confidence Bond Rent Suburbs | 113 |
+| Low-Confidence Bond Rent Suburbs | 119 |
+| Affordable Suburbs (< 30% income) | 24 |
+| Stressed Suburbs (30–40% income) | 134 |
+| Severe Crisis Suburbs (> 40% income) | 254 |
 
 ### Risk & Investment Strategy
 
@@ -66,6 +69,10 @@ The latest refresh now extracts quarterly sales volume from the property price s
 | Mean Absolute Error | $41,864 |
 | Cross-Validation Mean R² | 0.9627 |
 | Median Historical Growth Signal | 16.8% |
+
+### AutoML Benchmark
+
+Google Vertex AI AutoML was tested as a benchmark, not as the production forecast. After removing leaky growth features derived from the target, the corrected Vertex model achieved **R² = 0.84**, **MAE = $90,526**, **MAPE = 9.0%**, and **RMSE = $205,083**. The manually engineered Ridge model remained clearly stronger, so Ridge stays the main forecast model in this project.
 
 ---
 
@@ -179,7 +186,7 @@ The ultimate investment view combining four dimensions: current price (x-axis), 
 | **Property Prices** | 11,454 | Q1 2019 – Q1 2026 | 29 quarters, 414 suburbs |
 | **Crime Statistics** | 8 files | FY 2019-20 – Q2 2025-26 | SA Government open data |
 | **Census 2021** | 11 tables | 2021 | ABS Census (G01–G43) |
-| **Rental Market** | 361 suburbs | 2021–2026 | Fair rent, yields, affordability |
+| **Rental Market** | 16 bond reports + 414 suburb outputs | 2021 baseline + 2022 Q1 – 2025 Q4 bond data | Fair baseline, actual market rent, yields, affordability, bond confidence |
 | **Cultural Demographics** | 414 suburbs | 2021 | Indian, Chinese, Vietnamese, Italian, Greek communities |
 
 ### Feature Engineering
@@ -189,7 +196,7 @@ The master dataset contains **1,102 features** per suburb, engineered from raw d
 - **Property**: Price growth, volatility, quarterly trends, price tiers, sales count, market liquidity
 - **Crime**: Annualised crime rates, crime rate per 1,000 residents
 - **Census**: Income, education, household composition, age distribution
-- **Rental**: Fair rent, greediness index, yields, affordability ratios
+- **Rental**: Fair baseline rent, private rental bond market rent, market premium, bond confidence, yields, affordability ratios
 - **Risk**: Crime risk, economic risk, market risk, composite investment score
 
 ### Machine Learning Pipeline
@@ -199,6 +206,7 @@ The master dataset contains **1,102 features** per suburb, engineered from raw d
 | **Ridge Regression** | Price prediction (Best) | R² = 0.9695, MAE = $41,864 |
 | **Random Forest** | Price prediction | Strong but higher variance |
 | **Gradient Boosting** | Price prediction | Good generalisation |
+| **Vertex AI AutoML** | Benchmark experiment | R² = 0.84, MAE = $90,526 after leakage fix |
 | **5-Fold Cross-Validation** | Model validation | Consistent across folds |
 
 Three prediction scenarios were tested:
@@ -220,14 +228,14 @@ sa_property_ML/
 |-- 3. Investment_risk_analysis.ipynb      -> Multi-factor risk scoring framework
 |-- 4. historical_trend_analysis.ipynb     -> Historical market trends & COVID impact
 |-- 5. Deep_demo_analysis.ipynb            -> Cultural demographics deep-dive
-|-- 6. Rental_analysis.ipynb               -> Rental crisis & affordability analysis
+|-- 6. Rental_analysis.ipynb               -> Fair baseline vs rental bond market rent analysis
 |-- 7. viz.ipynb                           -> All 30 production visualizations
 |
 |-- data/
 |   |-- clean/                             -> master_dataset_by_suburb.csv (414 x 1,102)
 |   |-- property_prices/                   -> 29 quarterly price files
 |   |-- demographics/                      -> Census & cultural data
-|   |-- rental/                            -> Rental analysis outputs
+|   |-- rental/                            -> Rental analysis outputs + rental bond prep files
 |   |-- risk_analysis/                     -> Risk scoring outputs
 |   +-- predictions/                       -> ML prediction outputs
 |
@@ -256,7 +264,7 @@ sa_property_ML/
 | 14 | Education Impact on Prices | Demographics |
 | 15 | Indian Community Hotspots | Demographics |
 | 16 | Cultural Diversity — Top Communities | Demographics |
-| 17 | Fair Rent vs Actual Rent — Greediness Gap | Rental Crisis |
+| 17 | Fair Rent vs Actual Rent — Market Premium Gap | Rental Crisis |
 | 18 | Rental Yield Distribution | Rental Crisis |
 | 19 | Top 15 Highest Yield Suburbs | Rental Crisis |
 | 20 | Affordability Crisis — Pie Chart | Rental Crisis |
@@ -275,7 +283,7 @@ sa_property_ML/
 
 - **Python 3.10+** — pandas, numpy, scikit-learn
 - **Visualisation** — matplotlib, seaborn
-- **Data** — ABS Census 2021, SA Government Crime Data, Property Price Records
+- **Data** — ABS Census 2021, SA Government Crime Data, Property Price Records, SA Private Rental Bond Reports
 - **ML** — Ridge Regression, Random Forest, Gradient Boosting, 5-Fold CV
 
 ## How to Run
