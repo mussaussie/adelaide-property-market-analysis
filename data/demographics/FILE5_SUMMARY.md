@@ -39,12 +39,12 @@ Analyzed demographic patterns across 412 Adelaide suburbs to identify cultural c
 **Top Family Suburbs (>75% family households):**
 128 suburbs
 - Characteristics: Outer suburbs, new developments, large blocks
-- Avg price: $1,262,828
+- Avg price: $1,426,534
 
 **Top Non-Family Suburbs (>40% non-family):**
 69 suburbs
 - Characteristics: Inner city, CBD fringe, apartments
-- Avg price: $1,236,716
+- Avg price: $1,269,519
 
 **Investment Insight:**
 - Family suburbs: Buy houses (3-4 bed) - Target families with children
@@ -59,21 +59,21 @@ Analyzed demographic patterns across 412 Adelaide suburbs to identify cultural c
 - Oldest suburb: REGENCY PARK (81.0 years)
 
 **Young Suburbs (<35 years):** 39 suburbs
-- Avg price: $903,605
-- 7-year growth: 126.1%
+- Avg price: $950,470
+- 7-year growth: 130.9%
 - Characteristics: Growing families, first home buyers, outer suburbs
 
 **Mature Suburbs (>45 years):** 77 suburbs
-- Avg price: $1,500,045
-- 7-year growth: 95.6%
+- Avg price: $1,682,702
+- 7-year growth: 112.2%
 - Characteristics: Established areas, retirees, premium locations
 
 **Key Finding:**
-Young suburbs grew +30.5% MORE than mature suburbs!
+Young suburbs grew +18.8% MORE than mature suburbs!
 - Young = High growth potential (population boom)
 - Mature = Premium prices (established, scarce)
 
-**Age-Price Correlation:** +0.350
+**Age-Price Correlation:** +0.342
 - Older suburbs tend to be more expensive (established premium)
 
 ---
@@ -83,9 +83,9 @@ Young suburbs grew +30.5% MORE than mature suburbs!
 ### Mean vs Median Price Analysis
 
 Throughout this analysis, **mean (average) prices** were used for suburb comparisons:
-- **Overall mean price:** $1,238,887
-- **Overall median price:** $1,085,000
-- **Difference:** $153,887
+- **Overall mean price:** $1,294,031
+- **Overall median price:** $1,126,000
+- **Difference:** $168,031
 
 **Why mean is higher:**
 Premium suburbs (GLENELG $2.475M, LEABROOK $3.6M, MEDINDIE $3.825M) significantly pull the average upward, while median represents the "middle" suburb price.
@@ -94,8 +94,8 @@ Premium suburbs (GLENELG $2.475M, LEABROOK $3.6M, MEDINDIE $3.825M) significantl
 
 | Metric | Best Use Case | Adelaide Example |
 |--------|---------------|------------------|
-| **Mean** | Total market value, captures premium segment | $1,238,887 |
-| **Median** | Typical suburb price, robust to outliers | $1,085,000 |
+| **Mean** | Total market value, captures premium segment | $1,294,031 |
+| **Median** | Typical suburb price, robust to outliers | $1,126,000 |
 
 **For investment decisions:**
 - **Mean** shows where the money is (total market)
@@ -105,12 +105,12 @@ Premium suburbs (GLENELG $2.475M, LEABROOK $3.6M, MEDINDIE $3.825M) significantl
 **Example - Young vs Mature Suburbs:**
 ```
 Young suburbs:
-- Mean: $903,605
-- Median: $863,750
+- Mean: $950,470
+- Median: $862,000
 
 Mature suburbs:
-- Mean: $1,500,045  
-- Median: $1,367,500
+- Mean: $1,682,702  
+- Median: $1,450,250
 ```
 
 **In production dashboards:**
@@ -123,7 +123,7 @@ Would display both mean and median side-by-side with explanations, allowing user
 ### Data Completeness
 - Suburbs analyzed: 412
 - Demographic data: 100.0% complete
-- Price data: 89.3% complete
+- Price data: 87.6% complete
 
 ### Known Limitations
 1. **G09A Ancestry Data:** Male only (female population estimated as equal)
@@ -185,7 +185,7 @@ All files saved to: `data/demographics/`
 **Target Market:** Families with children, first home buyers
 **Key Features:** Schools, parks, backyards, safety
 **Locations:** Outer suburbs, growth corridors
-**Price Range:** $1,262,828 average
+**Price Range:** $1,426,534 average
 **Examples:** DIREK, SEAFORD MEADOWS, MORPHETT VALE
 
 ### 🏢 Singles/Professional Suburbs  
@@ -193,7 +193,7 @@ All files saved to: `data/demographics/`
 **Target Market:** Young professionals, students, retirees
 **Key Features:** CBD access, public transport, lifestyle amenities
 **Locations:** Inner city, CBD fringe
-**Price Range:** $1,236,716 average
+**Price Range:** $1,269,519 average
 **Examples:** ADELAIDE, BOWDEN, BROMPTON
 
 ### 🌏 Cultural Community Hubs
@@ -212,16 +212,16 @@ All files saved to: `data/demographics/`
 
 ### 👶 Young Growth Suburbs (Age <35)
 **Strategy:** Capital growth focus
-**Price:** 27% below average ($903,605)
-**Growth:** 126.1% over 7 years
+**Price:** 27% below average ($950,470)
+**Growth:** 130.9% over 7 years
 **Driver:** Population boom, infrastructure development
 **Risk:** Distance from CBD, longer commutes
 **Best For:** Long-term investors, first home buyers
 
 ### 👴 Mature Premium Suburbs (Age >45)
 **Strategy:** Prestige + stability
-**Price:** 21% above average ($1,500,045)
-**Growth:** 95.6% over 7 years  
+**Price:** 21% above average ($1,682,702)
+**Growth:** 112.2% over 7 years  
 **Driver:** Established amenity, scarcity, lifestyle
 **Risk:** Already expensive, limited growth room
 **Best For:** Lifestyle buyers, downsizers, prestige seekers

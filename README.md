@@ -1,6 +1,6 @@
 # Adelaide Property Market — Machine Learning Analysis
 
-> A comprehensive data science project analysing **414 suburbs** across **7 years** (2019–2025) of Adelaide's property market, combining property prices, crime statistics, Census demographics, rental data, and cultural community patterns to build predictive models and investment strategies.
+> A comprehensive data science project analysing **414 suburbs** across **29 quarters** (Q1 2019–Q1 2026) of Adelaide's property market, combining property prices, crime statistics, Census demographics, rental data, and cultural community patterns to build predictive models and investment strategies.
 
 **Author:** Abdul Mussavir | **Date:** February 2026
 
@@ -10,84 +10,87 @@
 
 > **This project is for educational and portfolio demonstration purposes only.** It is not financial advice. The analysis, predictions, and investment strategies presented here are based on publicly available historical data and statistical modelling — they do not guarantee future performance. Property markets are influenced by factors beyond the scope of this dataset (interest rates, government policy, global events, supply/demand dynamics, etc.). Any investment decisions should be made in consultation with qualified financial and real estate professionals. The author accepts no liability for decisions made based on this analysis.
 >
-> **Data limitations:** Crime statistics are sourced from SA Government open data and represent *reported* offences only. Census data is from 2021 and may not reflect current demographics. Property prices are median values per quarter and may not capture the full distribution within a suburb. Some suburbs have incomplete data across all 28 quarters. All derived metrics (risk scores, fair rent, greediness index) are calculated using assumptions documented in the respective notebooks — reasonable people may disagree with these assumptions or arrive at different conclusions using alternative methodologies.
+> **Data limitations:** Crime statistics are sourced from SA Government open data and represent *reported* offences only. Census data is from 2021 and may not reflect current demographics. Property prices are median values per quarter and may not capture the full distribution within a suburb. Some suburbs have incomplete data across all 29 quarters. All derived metrics (risk scores, fair rent, greediness index) are calculated using assumptions documented in the respective notebooks — reasonable people may disagree with these assumptions or arrive at different conclusions using alternative methodologies.
 
 ---
 
 ## Key Statistics at a Glance
 
-### Market Overview (2025)
+> **Latest refresh:** Outputs were regenerated on **23 April 2026** after adding `lsg_stats_2026_q1.xlsx` and `data_sa_crime_q2_2025-26.csv`. Some output filenames still contain `2019_2025`, `Q4_2025`, or `2025_2026` for downstream compatibility, but the contents now include the latest property quarter and crime data listed below.
+
+### Market Overview (Latest Quarter: Q1 2026)
 
 | Metric | Value |
 |--------|-------|
 | Suburbs Analysed | 414 |
 | Features Engineered | 1,093 per suburb |
-| Quarterly Records | 11,058 across 28 quarters |
-| Median Property Price (2025) | $1,085,000 |
-| Mean Property Price (2025) | $1,236,853 |
-| Price Range | $535,000 – $4,037,900 |
-| Median 7-Year Growth | 108.9% |
-| Average 7-Year Growth | 110.8% |
-| Maximum Growth (Direk) | 369.7% |
+| Quarterly Records | 11,454 across 29 quarters |
+| Median Property Price (Q1 2026) | $1,120,375 |
+| Mean Property Price (Q1 2026) | $1,276,034 |
+| Price Range | $536,000 – $6,572,500 |
+| Median Historical Growth | 111.6% |
+| Average Historical Growth | 111.9% |
+| Maximum Growth (Hackney) | 794.5% |
 
 ### Rental & Affordability
 
 | Metric | Value |
 |--------|-------|
-| Suburbs with Rental Data | 368 |
-| Median Rental Yield (House) | 2.89% |
-| Mean Rental Yield (House) | 2.80% |
-| Affordable Suburbs (< 30% income) | 28 (7.6%) |
-| Stressed Suburbs (30–40% income) | 225 (61.1%) |
-| Severe Crisis Suburbs (> 40% income) | 115 (31.3%) |
+| Suburbs with Rental Data | 361 |
+| Median Fair Rental Yield (House) | 2.29% |
+| Mean Fair Rental Yield (House) | 2.26% |
+| Affordable Suburbs (< 30% income) | 26 (7.2%) |
+| Stressed Suburbs (30–40% income) | 221 (61.2%) |
+| Severe Crisis Suburbs (> 40% income) | 114 (31.6%) |
 
 ### Risk & Investment Strategy
 
 | Category | Suburbs | % |
 |----------|---------|---|
-| Low Risk / High Return (BEST) | 65 | 17.6% |
-| Low Risk / Low Return (SAFE) | 244 | 65.9% |
-| High Risk / High Return (AGGRESSIVE) | 18 | 4.9% |
-| High Risk / Low Return (AVOID) | 9 | 2.4% |
-| Unknown Growth | 34 | 9.2% |
+| Low Risk / High Return (BEST) | 92 | 25.3% |
+| Low Risk / Low Return (SAFE) | 217 | 59.8% |
+| High Risk / High Return (AGGRESSIVE) | 18 | 5.0% |
+| High Risk / Low Return (AVOID) | 7 | 1.9% |
+| Unknown Growth | 29 | 8.0% |
 
 ### ML Model Performance
 
 | Metric | Value |
 |--------|-------|
 | Best Model | Ridge Regression |
-| R² Score | 0.9918 |
-| Mean Absolute Error | $31,905 |
-| Median Forecast Growth (2026) | 16.0% |
+| R² Score | 0.9695 |
+| Mean Absolute Error | $41,864 |
+| Cross-Validation Mean R² | 0.9627 |
+| Median Historical Growth Signal | 16.8% |
 
 ---
 
-## Top 10 Growth Suburbs (2019–2025)
+## Top 10 Growth Suburbs (to Q1 2026)
 
-| Rank | Suburb | Price 2019 | Price 2025 | Growth |
+| Rank | Suburb | First Price | Latest Price | Growth |
 |------|--------|-----------|-----------|--------|
-| 1 | **Direk** | $165,000 | $775,000 | 369.7% |
-| 2 | **Manningham** | $457,500 | $1,875,000 | 309.8% |
-| 3 | **Gillman** | $311,000 | $1,134,000 | 264.6% |
-| 4 | **Medindie** | $1,050,000 | $3,825,000 | 264.3% |
-| 5 | **Gilberton** | $1,135,000 | $4,037,900 | 255.8% |
-| 6 | **Frewville** | $687,444 | $2,312,500 | 236.4% |
-| 7 | **Elizabeth Downs** | $203,500 | $635,000 | 212.0% |
-| 8 | **Elizabeth East** | $220,000 | $681,000 | 209.5% |
-| 9 | **Elizabeth North** | $210,000 | $625,000 | 197.6% |
-| 10 | **Elizabeth South** | $210,000 | $620,000 | 195.2% |
+| 1 | **Hackney** | $436,000 | $3,900,000 | 794.5% |
+| 2 | **Bradbury** | $412,000 | $2,392,600 | 480.7% |
+| 3 | **Direk** | $165,000 | $785,000 | 375.8% |
+| 4 | **Springfield** | $1,655,000 | $6,572,500 | 297.1% |
+| 5 | **Kent Town** | $782,000 | $3,100,000 | 296.4% |
+| 6 | **Gillman** | $311,000 | $1,134,000 | 264.6% |
+| 7 | **Tennyson** | $1,030,000 | $3,720,000 | 261.2% |
+| 8 | **Frewville** | $687,444 | $2,480,000 | 260.8% |
+| 9 | **Gilberton** | $1,135,000 | $4,037,900 | 255.8% |
+| 10 | **Elizabeth** | $236,100 | $817,500 | 246.3% |
 
-> The growth story is split: premium inner-ring suburbs (Medindie, Gilberton, Manningham) have surged on wealth concentration, while outer-north budget suburbs (Elizabeth corridor) have benefited from first-home buyer demand and affordability migration.
+> The growth story is split: premium inner-ring suburbs (Springfield, Kent Town, Tennyson, Frewville, Gilberton) have surged on wealth concentration, while selected outer and fringe suburbs have benefited from affordability migration and low-base effects. Extreme growth results should be interpreted alongside transaction volume and data completeness.
 
 ---
 
 ## The Story in 10 Charts
 
-### 1. Seven Years of Adelaide Property Prices
+### 1. Twenty-Nine Quarters of Adelaide Property Prices
 
 ![Price Timeline](visualizations/viz05_price_timeline.png)
 
-Our story begins with the big picture. Adelaide's median property price tracked across 28 quarters (Q1 2019 – Q4 2025) reveals the full narrative arc — a COVID dip in 2020 that proved brief, an explosive recovery boom through 2021–2022, and sustained growth into 2025. The question is: *what's driving this, and where is the opportunity?*
+Our story begins with the big picture. Adelaide's median property price tracked across 29 quarters (Q1 2019 – Q1 2026) reveals the full narrative arc — a COVID dip in 2020 that proved brief, an explosive recovery boom through 2021–2022, and sustained growth into 2026. The question is: *what's driving this, and where is the opportunity?*
 
 ---
 
@@ -95,11 +98,11 @@ Our story begins with the big picture. Adelaide's median property price tracked 
 
 ![Price Distribution](visualizations/viz01_price_distribution.png)
 
-The distribution of prices across all 414 suburbs shows a right-skewed market — most suburbs cluster below $800K, but a long tail of premium suburbs stretches well beyond $1.5M. The gap between the median ($1.08M) and mean ($1.24M) reveals the inequality that runs through Adelaide's housing market. This isn't one market — it's many.
+The distribution of prices across all 414 suburbs shows a right-skewed market — many suburbs cluster below the market average, but a long tail of premium suburbs stretches well beyond $1.5M. The latest-quarter gap between the median ($1.12M) and mean ($1.28M) reveals the inequality that runs through Adelaide's housing market. This isn't one market — it's many.
 
 ---
 
-### 3. Winners and Losers — 7-Year Growth Extremes
+### 3. Winners and Losers — Historical Growth Extremes
 
 ![Top Bottom Growth](visualizations/viz08_top_bottom_growth.png)
 
@@ -127,7 +130,7 @@ Buyers pay a measurable premium for safety. The negative correlation between cri
 
 ![Greediness Gap](visualizations/viz17_greediness_gap.png)
 
-We calculated what rent *should* be (based on income, inflation, and market fundamentals) versus what landlords actually charge. The gap — the "greediness gap" — shows how much above fair market value tenants are paying. With 92.4% of suburbs in affordability stress or crisis, this is the hidden tax on renters.
+We calculated what rent *should* be (based on income, inflation, and market fundamentals) versus what landlords actually charge. The gap — the "greediness gap" — shows how much above fair market value tenants are paying. With 92.8% of suburbs in affordability stress or crisis, this is the hidden tax on renters.
 
 ---
 
@@ -135,7 +138,7 @@ We calculated what rent *should* be (based on income, inflation, and market fund
 
 ![Affordability Pie](visualizations/viz20_affordability_pie.png)
 
-Breaking every suburb into affordability categories: only **28 suburbs (7.6%)** are genuinely affordable. A staggering **225 suburbs (61.1%)** are in rental stress, and **115 suburbs (31.3%)** are in severe crisis — exceeding the 40% rent-to-income threshold.
+Breaking every suburb into affordability categories: only **26 suburbs (7.2%)** are genuinely affordable. A staggering **221 suburbs (61.2%)** are in rental stress, and **114 suburbs (31.6%)** are in severe crisis — exceeding the 40% rent-to-income threshold.
 
 ---
 
@@ -143,7 +146,7 @@ Breaking every suburb into affordability categories: only **28 suburbs (7.6%)** 
 
 ![Risk vs Return](visualizations/viz23_risk_vs_return.png)
 
-Every suburb plotted by its composite risk score against expected growth for 2026, creating four quadrants: **Best** (low risk, high return), **Aggressive** (high risk, high return), **Safe** (low risk, low return), and **Avoid** (high risk, low return). Smart investors target the top-left quadrant — and 65 suburbs sit there.
+Every suburb plotted by its composite risk score against expected growth, creating four quadrants: **Best** (low risk, high return), **Aggressive** (high risk, high return), **Safe** (low risk, low return), and **Avoid** (high risk, low return). Smart investors target the top-left quadrant — and 92 suburbs sit there in the latest run.
 
 ---
 
@@ -151,7 +154,7 @@ Every suburb plotted by its composite risk score against expected growth for 202
 
 ![Actual vs Predicted](visualizations/viz27_actual_vs_predicted.png)
 
-The moment of truth. Our Ridge regression model achieves an **R² of 0.9918** with a mean absolute error of just **$31,905** — across the full spectrum from $535K to $4M+ suburbs. The model isn't just academically interesting; it's practically reliable.
+The moment of truth. Our Ridge regression model achieves an **R² of 0.9695** with a mean absolute error of **$41,864** on the latest run — across the full spectrum from entry-level to premium suburbs. The model remains strongly predictive, with cross-validation mean R² of **0.9627**.
 
 ---
 
@@ -169,10 +172,10 @@ The ultimate investment view combining four dimensions: current price (x-axis), 
 
 | Source | Records | Timeframe | Details |
 |--------|---------|-----------|---------|
-| **Property Prices** | 11,058 | Q1 2019 – Q4 2025 | 28 quarters, 414 suburbs |
-| **Crime Statistics** | 7 files | FY 2019-20 – Q1 2025-26 | SA Government open data |
+| **Property Prices** | 11,454 | Q1 2019 – Q1 2026 | 29 quarters, 414 suburbs |
+| **Crime Statistics** | 8 files | FY 2019-20 – Q2 2025-26 | SA Government open data |
 | **Census 2021** | 11 tables | 2021 | ABS Census (G01–G43) |
-| **Rental Market** | 368 suburbs | 2021–2026 | Fair rent, yields, affordability |
+| **Rental Market** | 361 suburbs | 2021–2026 | Fair rent, yields, affordability |
 | **Cultural Demographics** | 414 suburbs | 2021 | Indian, Chinese, Vietnamese, Italian, Greek communities |
 
 ### Feature Engineering
@@ -189,7 +192,7 @@ The master dataset contains **1,093 features** per suburb, engineered from raw d
 
 | Model | Purpose | Performance |
 |-------|---------|-------------|
-| **Ridge Regression** | Price prediction (Best) | R² = 0.9918, MAE = $31,905 |
+| **Ridge Regression** | Price prediction (Best) | R² = 0.9695, MAE = $41,864 |
 | **Random Forest** | Price prediction | Strong but higher variance |
 | **Gradient Boosting** | Price prediction | Good generalisation |
 | **5-Fold Cross-Validation** | Model validation | Consistent across folds |
@@ -209,14 +212,14 @@ sa_property_ML/
 |-- 1. data_preparation_2019-2025.ipynb    -> Clean, merge & engineer 1,093 features
 |-- 2. Price_prediction_model.ipynb        -> Train Ridge, RF, GBR across 3 scenarios
 |-- 3. Investment_risk_analysis.ipynb      -> Multi-factor risk scoring framework
-|-- 4. historical_trend_analysis.ipynb     -> 7-year market trends & COVID impact
+|-- 4. historical_trend_analysis.ipynb     -> Historical market trends & COVID impact
 |-- 5. Deep_demo_analysis.ipynb            -> Cultural demographics deep-dive
 |-- 6. Rental_analysis.ipynb               -> Rental crisis & affordability analysis
 |-- 7. viz.ipynb                           -> All 30 production visualizations
 |
 |-- data/
 |   |-- clean/                             -> master_dataset_by_suburb.csv (414 x 1,093)
-|   |-- property_prices/                   -> 28 quarterly price files
+|   |-- property_prices/                   -> 29 quarterly price files
 |   |-- demographics/                      -> Census & cultural data
 |   |-- rental/                            -> Rental analysis outputs
 |   |-- risk_analysis/                     -> Risk scoring outputs
@@ -231,14 +234,14 @@ sa_property_ML/
 
 | # | Chart | Chapter |
 |---|-------|---------|
-| 1 | Property Price Distribution (2025) | Data Foundation |
+| 1 | Property Price Distribution (latest quarter) | Data Foundation |
 | 2 | Data Completeness — Quarters per Suburb | Data Foundation |
 | 3 | Correlation Matrix — Price Drivers | Data Foundation |
 | 4 | Price Range by Market Tier | Data Foundation |
-| 5 | Adelaide Median Price Timeline (28 Quarters) | Market Trends |
+| 5 | Adelaide Median Price Timeline (29 Quarters) | Market Trends |
 | 6 | Quarter-over-Quarter Growth Rate | Market Trends |
 | 7 | Seasonality — Best & Worst Quarters to Buy | Market Trends |
-| 8 | Top 10 vs Bottom 10 — 7-Year Growth | Market Trends |
+| 8 | Top 10 vs Bottom 10 — Historical Growth | Market Trends |
 | 9 | Volatility vs Return (Risk-Reward Tradeoff) | Market Trends |
 | 10 | Price Growth Heatmap — Top 30 Suburbs | Market Trends |
 | 11 | Income vs House Price | Demographics |
@@ -257,9 +260,9 @@ sa_property_ML/
 | 24 | Risk Component Breakdown — Safest vs Riskiest | Investment Risk |
 | 25 | Top 20 Investment Opportunities | Investment Risk |
 | 26 | Investment Strategy Distribution | Investment Risk |
-| 27 | Actual vs Predicted 2025 — Model Accuracy | Predictions |
+| 27 | Actual vs Predicted Latest Price — Model Accuracy | Predictions |
 | 28 | Prediction Residuals Distribution | Predictions |
-| 29 | Top 15 Growth Forecasts for 2026 | Predictions |
+| 29 | Top 15 Next-Year Growth Forecasts | Predictions |
 | 30 | The Final Verdict — Price x Growth x Yield Bubble | Predictions |
 
 ## Tech Stack
@@ -285,4 +288,4 @@ jupyter notebook
 
 ---
 
-*Built with Python, pandas, scikit-learn, and 7 years of Adelaide property data.*
+*Built with Python, pandas, scikit-learn, and 29 quarters of Adelaide property data.*
