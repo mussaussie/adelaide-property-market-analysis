@@ -23,7 +23,7 @@
 | Metric | Value |
 |--------|-------|
 | Suburbs Analysed | 414 |
-| Features Engineered | 1,093 per suburb |
+| Features Engineered | 1,102 per suburb |
 | Quarterly Records | 11,454 across 29 quarters |
 | Median Property Price (Q1 2026) | $1,120,375 |
 | Mean Property Price (Q1 2026) | $1,276,034 |
@@ -31,6 +31,10 @@
 | Median Historical Growth | 111.6% |
 | Average Historical Growth | 111.9% |
 | Maximum Growth (Hackney) | 794.5% |
+
+### Sales Count & Market Liquidity
+
+The latest refresh now extracts quarterly sales volume from the property price source files. Clean outputs include `Sales_Count` in the time series and suburb-level fields such as `Current_Sales_Count`, `Avg_Sales_Count`, `Total_Sales_Count`, and `Market_Liquidity_Category`. These fields are used for dashboard context because they show how many transactions support each suburb median. They were also tested as model inputs, but were not kept in the final prediction model because validation performance decreased slightly.
 
 ### Rental & Affordability
 
@@ -180,9 +184,9 @@ The ultimate investment view combining four dimensions: current price (x-axis), 
 
 ### Feature Engineering
 
-The master dataset contains **1,093 features** per suburb, engineered from raw data:
+The master dataset contains **1,102 features** per suburb, engineered from raw data:
 
-- **Property**: Price growth, volatility, quarterly trends, price tiers
+- **Property**: Price growth, volatility, quarterly trends, price tiers, sales count, market liquidity
 - **Crime**: Annualised crime rates, crime rate per 1,000 residents
 - **Census**: Income, education, household composition, age distribution
 - **Rental**: Fair rent, greediness index, yields, affordability ratios
@@ -202,6 +206,8 @@ Three prediction scenarios were tested:
 2. **Top 30 Features** — selected by correlation
 3. **Domain Expert** — 28 hand-picked meaningful features
 
+Sales-count features were evaluated after the Q1 2026 refresh. The no-sales Ridge model remained stronger (R² = 0.9695, MAE = $41,864), while adding sales features reduced the best test result to R² = 0.9680 and MAE = $47,050. Sales count is therefore retained as dashboard context, not as a model input.
+
 ---
 
 ## Analysis Pipeline
@@ -209,7 +215,7 @@ Three prediction scenarios were tested:
 ```
 sa_property_ML/
 |
-|-- 1. data_preparation_2019-2025.ipynb    -> Clean, merge & engineer 1,093 features
+|-- 1. data_preparation_2019-2025.ipynb    -> Clean, merge & engineer 1,102 features
 |-- 2. Price_prediction_model.ipynb        -> Train Ridge, RF, GBR across 3 scenarios
 |-- 3. Investment_risk_analysis.ipynb      -> Multi-factor risk scoring framework
 |-- 4. historical_trend_analysis.ipynb     -> Historical market trends & COVID impact
@@ -218,7 +224,7 @@ sa_property_ML/
 |-- 7. viz.ipynb                           -> All 30 production visualizations
 |
 |-- data/
-|   |-- clean/                             -> master_dataset_by_suburb.csv (414 x 1,093)
+|   |-- clean/                             -> master_dataset_by_suburb.csv (414 x 1,102)
 |   |-- property_prices/                   -> 29 quarterly price files
 |   |-- demographics/                      -> Census & cultural data
 |   |-- rental/                            -> Rental analysis outputs

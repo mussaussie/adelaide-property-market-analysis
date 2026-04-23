@@ -10,6 +10,15 @@ Min_Price_Ever,Property,Property price metric: Min_Price_Ever
 Max_Price_Ever,Property,Property price metric: Max_Price_Ever
 Price_Volatility,Property,Property price metric: Price_Volatility
 Quarter_Count,Property,Property price metric: Quarter_Count
+Current_Sales_Count,Property,Property price metric: Current_Sales_Count
+Avg_Sales_Count,Property,Property price metric: Avg_Sales_Count
+Median_Sales_Count,Property,Property price metric: Median_Sales_Count
+Min_Sales_Count,Property,Property price metric: Min_Sales_Count
+Max_Sales_Count,Property,Property price metric: Max_Sales_Count
+Total_Sales_Count,Property,Property price metric: Total_Sales_Count
+Sales_Count_Volatility,Property,Property price metric: Sales_Count_Volatility
+Low_Sales_Flag,Property,Property price metric: Low_Sales_Flag
+Market_Liquidity_Category,Property,Property price metric: Market_Liquidity_Category
 Total_Crime_Count,Crime,Crime statistic: Total_Crime_Count
 Property_Crime_Count,Crime,Crime statistic: Property_Crime_Count
 Person_Crime_Count,Crime,Crime statistic: Person_Crime_Count
