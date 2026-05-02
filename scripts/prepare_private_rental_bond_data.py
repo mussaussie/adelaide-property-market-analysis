@@ -23,6 +23,7 @@ MASTER_PATH = ROOT / "data" / "clean" / "master_dataset_by_suburb.csv"
 FAIR_RENT_INFLATION_FACTOR = 1.30
 HOUSE_RENT_PREMIUM = 1.15
 UNIT_RENT_DISCOUNT = 0.90
+HOUSEHOLD_INCOME_GROWTH_FACTOR = 1.1425
 
 SUBURB_ALIASES = {
     "O HALLORAN HILL": "O'HALLORAN HILL",
@@ -355,8 +356,11 @@ def build_latest_dataset(timeseries: pd.DataFrame, master: pd.DataFrame) -> pd.D
     latest["Actual_Unit_Rental_Yield_Percent"] = (
         latest["Actual_Unit_Rent_2025"] * 52 / latest["Current_Price_2025"] * 100
     )
+    latest["Estimated_Household_Income_2025"] = (
+        latest["G02_Median_tot_hhd_inc_weekly"] * HOUSEHOLD_INCOME_GROWTH_FACTOR
+    )
     latest["Actual_Rent_To_Household_Income_Percent"] = (
-        latest["Actual_Market_Rent_2025"] / latest["G02_Median_tot_hhd_inc_weekly"] * 100
+        latest["Actual_Market_Rent_2025"] / latest["Estimated_Household_Income_2025"] * 100
     )
     latest["Has_Private_Rental_Bond_Data"] = latest["Actual_Market_Rent_2025"].notna()
 
